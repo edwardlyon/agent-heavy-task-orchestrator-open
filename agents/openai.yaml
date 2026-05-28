@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Heavy Orchestrator"
+  short_description: "Resettable worker-slot pipeline"
+  default_prompt: "Use the heavy task orchestrator skill to decompose this request into bounded work orders, reuse a small pool of resettable workers, and pass only verified handoff packets between stages."
